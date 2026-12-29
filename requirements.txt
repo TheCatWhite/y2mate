@@ -1,0 +1,4 @@
+# Dépendances de telechargeur_youtube.py
+# ffmpeg et Deno s'installent à part (ce ne sont pas ces paquets pip)
+PySide6
+yt-dlp[default]
